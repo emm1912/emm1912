@@ -1,16 +1,63 @@
-## Hi there 👋
 
-<!--
-**emm1912/emm1912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Gerardo Emmanuel Bustos Cordova
 
-Here are some ideas to get you started:
+### Robotics Engineer | Embedded Systems | Electronics | Test Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Robotics Engineer with professional experience in automotive embedded software testing, Python automation, CAN communication analysis and Hardware-in-the-Loop (HiL) validation.
+
+My engineering projects focus on embedded systems, microcontrollers, PCB design, wireless communication, battery-powered electronics, power conversion and hardware integration.
+
+## Technical Skills
+
+- **Programming:** Python, C, SQL
+- **Embedded Systems:** AVR, ATmega8, ESP8266, Raspberry Pi
+- **Electronics:** Altium Designer, PCB design, sensors, ADC
+- **Communication:** CAN, UART, XBee, MQTT
+- **Automation:** PLC programming, NI TestStand, Python automation
+- **Operating Systems:** Linux
+- **Cloud:** Google Cloud Platform, Vertex AI
+
+## Selected Engineering Projects
+
+### AVR / XBee Wireless Controller
+Embedded C project using an ATmega8 microcontroller, XBee wireless communication and a custom PCB designed with Altium Designer.
+
+[View Repository](https://github.com/emm1912/RadioController-with-an-AVR---Xbee)
+
+### GameBerry – Raspberry Pi Portable Gaming Device
+Portable gaming system featuring battery-powered electronics, 18650 cells, charging circuitry, DC-DC conversion and a custom enclosure.
+
+### OpenHAB Security Centre
+Raspberry Pi home automation system integrating ESP8266 devices, MQTT, environmental sensors and Python.
+
+### Embedded Laptop Modification
+Hardware integration project involving an industrial touchscreen, LVDS connections and DC-DC power conversion.
+
+## Robotics Competitions & Awards
+
+- **3rd Place – RoboGames 2013**, 500 g Autonomous Sumo category, robot Centinela. San Mateo, California. Two-person university team.
+- **3rd Place – RoboShow México 2012**, Minisumo category.
+- Participant – National Robot Wars competitions, Mexico.
+- Participant – SumoWAR 2012.
+
+## Professional Background
+
+- Embedded Software Testing Engineer – Hinduja Tech / Ford GTBC
+- Junior Python Developer – Next Technologies
+- Infrastructure Engineer – Merck México
+- Project Engineer – STC Metro, Mexico City
+
+## Education
+
+Industrial Robotics Engineering  
+Instituto Politécnico Nacional (IPN), ESIME Azcapotzalco
+
+## Languages
+
+- Spanish – Native
+- English – Advanced
+- German – Basic
+
+---
+
+**Contact:** emm1912@hotmail.com
