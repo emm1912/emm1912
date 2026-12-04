@@ -43,7 +43,7 @@ Hardware integration project involving an industrial touchscreen, LVDS connectio
 
 ## Robotics Competitions & Awards
 
-- **3rd Place – RoboGames 2013**, 500 g Autonomous Sumo category, robot Centinela. San Mateo, California. Two-person university team.
+- **3rd Place – RoboGames 2013**, 500 g Autonomous Sumo category, robot Centinela. San Mateo, California. Two-person university team. Find Centinela [Here](http://robogames.net/2013.php)
 - **3rd Place – RoboShow México 2012**, Minisumo category.
 - Participant – National Robot Wars competitions, Mexico.
 - Participant – SumoWAR 2012.
