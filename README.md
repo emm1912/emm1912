@@ -27,11 +27,19 @@ Embedded C project using an ATmega8 microcontroller, XBee wireless communication
 ### GameBerry – Raspberry Pi Portable Gaming Device
 Portable gaming system featuring battery-powered electronics, 18650 cells, charging circuitry, DC-DC conversion and a custom enclosure.
 
+[View Repository](https://github.com/emm1912/Gameberry-portable-raspberry-pi)
+
+
 ### OpenHAB Security Centre
 Raspberry Pi home automation system integrating ESP8266 devices, MQTT, environmental sensors and Python.
 
+[View Repository](https://github.com/emm1912/Openhab-home-security-automation)
+
+
 ### Embedded Laptop Modification
 Hardware integration project involving an industrial touchscreen, LVDS connections and DC-DC power conversion.
+
+[View Repository](https://github.com/emm1912/Embedded-laptop-retrogaming)
 
 ## Robotics Competitions & Awards
 
